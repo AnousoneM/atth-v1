@@ -1,0 +1,46 @@
+:root{
+  --atth-blue:#2E80EF;
+}
+
+/* Global */
+body{
+  background:#f8f9fa;
+}
+
+/* Navbar */
+.atth-navbar{
+  background:var(--atth-blue) !important;
+}
+.atth-logo{
+  height:38px;
+  width:auto;
+}
+.atth-navbar .nav-link{
+  color:#fff !important;
+  font-weight:500;
+  opacity:.95;
+}
+.atth-navbar .nav-link.active,
+.atth-navbar .nav-link:hover{
+  opacity:1;
+  text-decoration:underline;
+  text-underline-offset:6px;
+}
+
+/* Buttons */
+.btn-atth{
+  background:var(--atth-blue);
+  border-color:var(--atth-blue);
+  color:#fff;
+}
+.btn-atth:hover{
+  background:#1d6ad6;
+  border-color:#1d6ad6;
+  color:#fff;
+}
+
+/* Titles */
+.atth-title{
+  color:var(--atth-blue);
+  font-weight:600;
+}
